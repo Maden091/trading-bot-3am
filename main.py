@@ -8,7 +8,7 @@ STATUS_LINE = "03:04 AM: Sold your ETH for a frog coin; confidence remains dange
 
 def main() -> int:
     line = STATUS_LINE.strip()
-    if not line or "\n" in line or len(line) >= 140:
+    if not line or "\n" in line or "\r" in line or len(line) >= 140:
         raise ValueError("Status line must be a single non-empty line under 140 characters.")
 
     print(line)
